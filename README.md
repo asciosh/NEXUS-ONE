@@ -12,7 +12,7 @@ I had a Huawei P20 Lite and an MSP430 LaunchPad sitting in a drawer. I wanted to
 
 [**Download Desktop for Windows x64**](https://github.com/asciosh/NEXUS-ONE/releases/latest) · [Verify the ZIP](DOWNLOAD.md)
 
-**NEXUS ONE Desktop 1.1** is a free Windows x64 companion. Run it from an extracted folder, with no phone, board, account or installer. See the [download and verification steps](DOWNLOAD.md).
+**NEXUS ONE Desktop 1.2** is a free Windows x64 companion. Run it from an extracted folder, with no phone, board, account or installer. See the [download and verification steps](DOWNLOAD.md).
 
 ![NEXUS ONE Desktop in Simulation mode, showing two load charts, a virtual phone and an interactive LaunchPad illustration](media/desktop.png)
 
@@ -21,6 +21,8 @@ I had a Huawei P20 Lite and an MSP430 LaunchPad sitting in a drawer. I wanted to
 | Try this | What you will see |
 | --- | --- |
 | **This PC** | CPU load and physical memory use sampled on your computer |
+| **Help** or **F1** | An offline guide that leaves the charts visible |
+| **Amber footer** | CPU at 95% or RAM at 90% or higher for three consecutive samples |
 | **Pause** or **P** | Freeze a load spike, compare it with the session highs, then resume |
 | **Peaks** | Session highs next to the current readings |
 | **Simulation** | A repeatable set of example readings, kept separate from PC data |
@@ -29,9 +31,13 @@ I had a Huawei P20 Lite and an MSP430 LaunchPad sitting in a drawer. I wanted to
 
 ## What the real hardware does
 
+The private hardware build has reached **N16.0 Stable**. The Windows download follows its own version numbers. Desktop 1.2.0 works with your PC alone. The following features describe the original build on my desk.
+
 The physical prototype lives on my desk. **Pocket Nexus** turns the phone into a glanceable display. **H10** runs on the LaunchPad. The PC connects them over USB.
 
 While I’m playing, I can see GPU load on the phone without covering the game. A tap on S1 brings up the network view. Pressing both buttons hides the ordinary lights. When the computer is off, the phone still works as a desk clock.
+
+A swipe on the phone brings up network and disk activity. When a supported game engine supplies frame timings, the display can show FPS and frame-time statistics. Otherwise I see GPU load, temperature, video memory and power where available.
 
 I enable audio controls for a session when I need them. Holding S1 mutes or restores the mic. Holding S2 switches between headphones and speakers. One green pulse means headphones, two mean speakers. On the phone I can adjust an individual app, see the current track or choose an output directly.
 

@@ -1,5 +1,13 @@
 # Release notes
 
+## Desktop 1.2.0
+
+- Open the offline guide with Help or F1. Press Escape to return.
+- Spot sustained CPU and memory load in the footer. Each threshold requires three consecutive samples from the selected source.
+- See a clear 60-sample history label even after a pause.
+
+The original hardware build reached N16.0 Stable. Its Android client, Windows hardware agent and firmware remain private.
+
 ## Desktop 1.1.0
 
 - Pause and resume with the new button or the P key. Inspect Live and Peaks while paused.
