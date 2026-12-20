@@ -10,7 +10,9 @@ I had a Huawei P20 Lite and an MSP430 LaunchPad sitting in a drawer. I wanted to
 
 ## Try it on your PC
 
-**NEXUS ONE Desktop 1.0** is a free Windows x64 companion. Run it from an extracted folder, with no phone, board, account or installer. See the [download and verification steps](DOWNLOAD.md).
+[**Download Desktop for Windows x64**](https://github.com/asciosh/NEXUS-ONE/releases/latest) · [Verify the ZIP](DOWNLOAD.md)
+
+**NEXUS ONE Desktop 1.1** is a free Windows x64 companion. Run it from an extracted folder, with no phone, board, account or installer. See the [download and verification steps](DOWNLOAD.md).
 
 ![NEXUS ONE Desktop in Simulation mode, showing two load charts, a virtual phone and an interactive LaunchPad illustration](media/desktop.png)
 
@@ -19,23 +21,26 @@ I had a Huawei P20 Lite and an MSP430 LaunchPad sitting in a drawer. I wanted to
 | Try this | What you will see |
 | --- | --- |
 | **This PC** | CPU load and physical memory use sampled on your computer |
+| **Pause** or **P** | Freeze a load spike, compare it with the session highs, then resume |
 | **Peaks** | Session highs next to the current readings |
 | **Simulation** | A repeatable set of example readings, kept separate from PC data |
-| **Dynamic** | Virtual LEDs responding to CPU and RAM load |
+| **Dynamic** | Steady load indicators in Live and quick pulses in Peaks |
 | **Breathe** | A slow green pulse on the virtual board |
 
 ## What the real hardware does
 
 The physical prototype lives on my desk. **Pocket Nexus** turns the phone into a glanceable display. **H10** runs on the LaunchPad. The PC connects them over USB.
 
-During a game I can tap S1 to see peak readings on the phone and tap it again to return to live values. With media controls enabled for the session, S2 pauses a track and double presses change the volume. When the computer is off, the phone still works as a desk clock. The board can run local gestures as long as it has power.
+While I’m playing, I can see GPU load on the phone without covering the game. A tap on S1 brings up the network view. Pressing both buttons hides the ordinary lights. When the computer is off, the phone still works as a desk clock.
+
+I enable audio controls for a session when I need them. Holding S1 mutes or restores the mic. Holding S2 switches between headphones and speakers. One green pulse means headphones, two mean speakers. On the phone I can adjust an individual app, see the current track or choose an output directly.
 
 <details>
-<summary>See the private prototype's device panel</summary>
+<summary>See the private prototype's audio panel</summary>
 
-![Simulated Windows panel for Huawei P20 Lite and MSP430F5529, with media controls off](media/prototype-panel.png)
+![Simulated audio panel showing headphones selected and the LED guide](media/prototype-panel.png)
 
-*Rendered preview with simulated connection indicators. The physical checks are listed in the [build notes](HARDWARE.md).*
+*Rendered preview with simulated audio activity. The physical checks are listed in the [build notes](HARDWARE.md).*
 
 </details>
 

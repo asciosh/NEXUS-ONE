@@ -4,12 +4,12 @@
 
 ## Download
 
-1. Open **Releases** on the repository home page and select **Desktop 1.0.0**.
-2. Under **Assets**, download `NEXUS-ONE-Desktop-1.0.0-win-x64.zip` and the matching `.zip.sha256` file. The automatically generated source archives contain only the showcase documents and images.
+1. Open [Releases](https://github.com/asciosh/NEXUS-ONE/releases/latest) on the repository home page and select **Desktop 1.1.0**.
+2. Under **Assets**, download `NEXUS-ONE-Desktop-1.1.0-win-x64.zip` and the matching `.zip.sha256` file. The automatically generated source archives contain only the showcase documents and images.
 3. Compare the ZIP checksum before extracting. In PowerShell, from the download folder, run
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 -LiteralPath .\NEXUS-ONE-Desktop-1.0.0-win-x64.zip
+   Get-FileHash -Algorithm SHA256 -LiteralPath .\NEXUS-ONE-Desktop-1.1.0-win-x64.zip
    ```
 
    Compare the full result with the published digest. A checksum detects differences. It does not authenticate the publisher.
@@ -27,6 +27,8 @@ A Windows x64 PC with .NET Framework 4.8 and Windows Presentation Foundation. A 
 
 **Simulation** starts with a generated history. Switching the data source clears the previous session. **Peaks** shows the largest values seen since the last reset. **Live** returns to the current sample. **Reset** starts a fresh history for the selected source.
 
-**Dynamic**, **Breathe** and **Off** change virtual LEDs only. Windows animation preferences can make the lights appear steady. The app never tries to pair with a phone, open a serial port or send media keys.
+**Pause** or **P** freezes the charts and lights. Switch between Live and Peaks to inspect a spike. Press **P** again to resume. A gap marks the interruption. Reset and source changes also resume sampling.
+
+**Dynamic** shows CPU in red and RAM in green. Live uses steady lights and Peaks pulses quickly. **Breathe** gives a slow green pulse. **Off** turns both virtual lights off. Windows animation preferences can make the lights appear steady. The app never tries to pair with a phone, open a serial port or send media keys.
 
 Close the window to end the session. Delete the extracted folder to remove the app.

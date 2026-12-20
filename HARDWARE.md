@@ -14,11 +14,12 @@ The best part of the build was deciding what each device could do well. A phone 
 
 1. I launch the Windows agent manually. The phone and board can arrive later.
 2. The PC identifies the application UART and waits for H10 to confirm its capabilities. The debug interface is separate.
-3. Pocket receives a limited display feed through an authenticated local USB connection. If the link goes away, stale PC readings disappear.
-4. A short S1 press switches between current readings and peaks. Pressing both buttons returns to Live and medium brightness. Media controls require explicit permission each session.
-5. The physical red LED follows CPU load. Green responds to GPU activity and operating mode. Thermal warnings take priority.
+3. Pocket receives readings over an authenticated USB link. The phone adjusts to ambient light and switches to a larger GPU view during gaming.
+4. S1 opens Network. Both buttons together toggle Discreet. When audio controls are enabled, S2 plays or pauses and double clicks adjust volume.
+5. The phone shows per-app volume and track information. Holding S1 toggles the microphone. Solid red signals mute. Critical alerts take priority.
+6. Holding S2 changes the Windows playback default. One green pulse means headphones, two mean speakers and three indicate failure. The call default stays separate. A player with its own output preference may keep using that device.
 
-The public desktop edition uses **RAM** for the virtual green LED so it can work without a vendor-specific GPU library.
+The standalone Windows edition uses two virtual lights for CPU and RAM. The physical audio controls belong to the private prototype.
 
 ## What was verified
 
@@ -29,7 +30,10 @@ The public desktop edition uses **RAM** for the virtual green LED so it can work
 | Play, pause and volume | Physical button presses with session permission |
 | Reconnection | Separate USB unplug and reconnect tests for each device |
 | English Pocket build | Installed in the dedicated profile and verified back in kiosk mode |
-| New desktop panel effects on physical LEDs | Still pending. Only the software behavior was checked |
+| Physical LED effects | Steady Live, slow Breathe and rapid Peaks observed on the board |
+| Desk and Gaming | Full-screen game and return to Desk confirmed on the phone and board |
+| Playback routing | Listening test confirmed headphones → speakers → headphones with matching LED pulses |
+| Response time | Open mixer refresh measured at 500 ms on local loopback. Physical press-to-sound delay was not measured |
 | Direct phone-to-board operation | Unverified. The integrated prototype uses the PC |
 
 The demonstration is specific to this build. No flashing tool, firmware file, Android installer, device backup, pairing credential or system image is distributed here.
