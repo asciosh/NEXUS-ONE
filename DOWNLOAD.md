@@ -1,0 +1,32 @@
+# NEXUS ONE Desktop for Windows
+
+[Project overview](README.md) · [Personal use terms](LICENSE.txt)
+
+## Download
+
+1. Open **Releases** on the repository home page and select **Desktop 1.0.0**.
+2. Under **Assets**, download `NEXUS-ONE-Desktop-1.0.0-win-x64.zip` and the matching `.zip.sha256` file. The automatically generated source archives contain only the showcase documents and images.
+3. Compare the ZIP checksum before extracting. In PowerShell, from the download folder, run
+
+   ```powershell
+   Get-FileHash -Algorithm SHA256 -LiteralPath .\NEXUS-ONE-Desktop-1.0.0-win-x64.zip
+   ```
+
+   Compare the full result with the published digest. A checksum detects differences. It does not authenticate the publisher.
+4. Extract to a new folder. Read `LICENSE.txt` and open `NexusOneDesktop.exe`. No administrator rights are needed.
+
+The executable is unsigned. Windows may display a warning. Keep security protections enabled. If the origin or checksum is uncertain, do not run the file.
+
+## Requirements
+
+A Windows x64 PC with .NET Framework 4.8 and Windows Presentation Foundation. A separate SDK, Visual Studio, Python, an Android phone and USB drivers are unnecessary. This release was tested on one Windows PC.
+
+## Controls
+
+**This PC** uses Windows system counters. The first CPU reading requires two samples. A dash means the reading is unavailable. CPU load measures busy processor time and may differ from Task Manager. The charts hold up to 60 one-second samples. Minimizing pauses sampling.
+
+**Simulation** starts with a generated history. Switching the data source clears the previous session. **Peaks** shows the largest values seen since the last reset. **Live** returns to the current sample. **Reset** starts a fresh history for the selected source.
+
+**Dynamic**, **Breathe** and **Off** change virtual LEDs only. Windows animation preferences can make the lights appear steady. The app never tries to pair with a phone, open a serial port or send media keys.
+
+Close the window to end the session. Delete the extracted folder to remove the app.

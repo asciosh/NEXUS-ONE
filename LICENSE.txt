@@ -1,0 +1,22 @@
+NEXUS ONE Desktop - Personal Use Terms
+Version 1.0 | 2026
+
+Copyright (c) 2026 NEXUS ONE contributors. All rights reserved.
+
+You may download, install and run the unmodified NEXUS ONE Desktop
+executable on your own Windows computers free of charge for personal,
+non-commercial use. You may keep a private backup for that use.
+
+These terms do not grant permission to redistribute, rehost, sell,
+sublicense, modify or incorporate the software or its code into another
+product. There is no source code license. You may share the official
+project and release links.
+
+The project documentation and artwork are provided for viewing.
+No separate license to redistribute or adapt them is granted.
+Rights granted by GitHub's terms for content hosted on GitHub remain
+unaffected. Third-party names and marks belong to their owners.
+
+These terms do not limit any rights you have under applicable law that
+cannot be waived by agreement. The software is provided as is, without
+warranty to the extent permitted by law.

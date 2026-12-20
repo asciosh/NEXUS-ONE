@@ -1,0 +1,13 @@
+# Only the reviewed showcase belongs in this repository.
+*
+!/.gitignore
+!/README.md
+!/LICENSE.txt
+!/DOWNLOAD.md
+!/HARDWARE.md
+!/CHANGELOG.md
+!/SECURITY.md
+!/NOTICES.md
+!/media/
+!/media/desktop.png
+!/media/prototype-panel.png
