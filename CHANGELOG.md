@@ -1,5 +1,12 @@
 # Release notes
 
+## Desktop 1.3.0
+
+- Choose **Pin** or press **T** to keep CPU and memory charts above other windows. Press **T** again to unpin. The setting lasts for this session.
+- The offline guide now covers pinning.
+
+The [hardware story](HARDWARE.md) adds an original desk photograph, standalone startup and the Guardian battery monitor from the private N16.2.1 prototype. The public Windows app still works without USB hardware.
+
 ## Desktop 1.2.0
 
 - Open the offline guide with Help or F1. Press Escape to return.

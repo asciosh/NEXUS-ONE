@@ -4,12 +4,12 @@
 
 ## Download
 
-1. Open [Releases](https://github.com/asciosh/NEXUS-ONE/releases/latest) on the repository home page and select **Desktop 1.2.0**.
-2. Under **Assets**, download `NEXUS-ONE-Desktop-1.2.0-win-x64.zip` and the matching `.zip.sha256` file. The automatically generated source archives contain only the showcase documents and images.
+1. Open [Releases](https://github.com/asciosh/NEXUS-ONE/releases/latest) on the repository home page and select **Desktop 1.3.0**.
+2. Under **Assets**, download `NEXUS-ONE-Desktop-1.3.0-win-x64.zip` and the matching `.zip.sha256` file. The automatically generated source archives contain only the showcase documents and images.
 3. Compare the ZIP checksum before extracting. In PowerShell, from the download folder, run
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 -LiteralPath .\NEXUS-ONE-Desktop-1.2.0-win-x64.zip
+   Get-FileHash -Algorithm SHA256 -LiteralPath .\NEXUS-ONE-Desktop-1.3.0-win-x64.zip
    ```
 
    Compare the full result with the published digest. A checksum detects differences. It does not authenticate the publisher.
@@ -22,6 +22,8 @@ The executable is unsigned. Windows may display a warning. Keep security protect
 A Windows x64 PC with .NET Framework 4.8 and Windows Presentation Foundation. A separate SDK, Visual Studio, Python, an Android phone and USB drivers are unnecessary. This release was tested on one Windows PC.
 
 ## Controls
+
+**Pin** keeps the window above other normal desktop windows. Choose **Unpin** to release it. With the window focused, **T** toggles the same setting. Pinning resets when you close the app.
 
 **Help** or **F1** opens the offline guide. The charts continue updating unless paused. Press **Escape** or select **Close** to return to the virtual desk.
 
